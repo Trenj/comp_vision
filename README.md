@@ -9,17 +9,23 @@
 | `lab1/` | Практическая работа № 1 «OpenCV» | Базовые операции с изображениями в OpenCV |
 | `lab2/` | Практическая работа № 2 «Геометрические трансформации и специальные функции в библиотеке OpenCV» | Геометрические преобразования изображений |
 | `lab3/` | Практическая работа № 3 «Pillow Library (PIL)» | Работа с изображениями средствами Pillow |
+| `lab4/` | Практическая работа № 4 «Геометрические трансформации и специальные функции в библиотеке Pillow» | Геометрические преобразования и специальные функции в Pillow |
+| `lab5/` | Практическая работа № 5 «Основы работы в Keras» | Основы работы с нейронными сетями в Keras |
+| `lab6/` | Практическая работа № 6 «Классификация изображений с использованием PyTorch» | Классификация изображений (5 классов) на PyTorch |
+| `lab7/` | Практическая работа № 7 «Перенос обучения PyTorch» | Перенос обучения (ResNet18): fine-tuning и feature extraction |
+| `lab8/` | Практическая работа № 8 «Сверточные нейронные сети» | Бинарная классификация собственной свёрточной сетью |
 
 В каждом каталоге находятся:
 
 - `task.txt` — текст задания;
 - `Практическая работа N.ipynb` — Jupyter-ноутбук с выполненной работой;
-- изображения, использованные в работе.
+- изображения, использованные в работе (в некоторых работах данные загружаются из внешнего источника или Google Диска).
 
 ## Требования
 
 - Python 3;
-- библиотеки: `opencv-python`, `pillow`, `numpy`, `matplotlib`, `ipykernel`.
+- библиотеки: `opencv-python`, `pillow`, `numpy`, `matplotlib`, `pandas`, `scikit-learn`, `ipykernel`;
+- для работ 5–8: `tensorflow`/`keras` (lab5), `torch` и `torchvision` (lab6–lab8).
 
 ## Запуск
 
@@ -29,7 +35,9 @@ python -m venv .venv
 source .venv/bin/activate
 
 # установка зависимостей
-pip install opencv-python pillow numpy matplotlib ipykernel
+pip install opencv-python pillow numpy matplotlib pandas scikit-learn ipykernel
+pip install tensorflow
+pip install torch torchvision
 
 # запуск Jupyter
 jupyter notebook
